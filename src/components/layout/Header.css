@@ -1,0 +1,106 @@
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 80;
+  background-color: var(--color-surface-glass);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-bottom: 1px solid var(--color-border-strong);
+  transition: box-shadow var(--transition-fast);
+}
+
+.site-header__logo-img {
+  height: 50px;
+  width: auto;
+  object-fit: contain;
+  mix-blend-mode: multiply;
+  margin-bottom: 0.5rem;
+}
+
+.site-header--scrolled {
+  box-shadow: 0 6px 24px rgba(44, 58, 50, 0.06);
+}
+
+.site-header__inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 76px;
+  gap: 1rem;
+}
+
+.site-header__brand {
+  display: flex;
+  flex-direction: column;
+}
+
+.site-header__logo {
+  font-family: var(--font-serif);
+  font-size: 1.75rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  line-height: 1;
+  color: var(--color-brand-primary);
+}
+
+.site-header__tagline {
+  font-size: 0.62rem;
+  letter-spacing: 0.18em;
+  color: var(--color-brand-accent);
+  font-weight: 600;
+  margin-top: 2px;
+}
+
+.site-header__nav {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+}
+
+.site-header__link {
+  font-size: var(--text-sm);
+  font-weight: 500;
+  color: var(--color-text-secondary);
+  transition: color var(--transition-fast);
+}
+
+.site-header__link:hover {
+  color: var(--color-brand-primary);
+}
+
+.site-header__menu-btn {
+  display: none;
+  color: var(--color-brand-primary);
+}
+
+@media (max-width: 860px) {
+  .site-header__nav {
+    display: none;
+  }
+
+  .site-header__logo-img {
+    height: 50px;
+  }
+
+  .site-header__nav--open {
+    display: flex;
+    flex-direction: column;
+    position: absolute;
+    top: 76px;
+    left: 0;
+    right: 0;
+    background-color: var(--color-bg-primary);
+    padding: 1.5rem var(--container-pad);
+    border-bottom: 1px solid var(--color-border-subtle);
+    box-shadow: var(--shadow-soft);
+    gap: 1.15rem;
+  }
+
+  .site-header__cta-desktop {
+    display: none;
+  }
+
+  .site-header__menu-btn {
+    display: inline-flex;
+  }
+}

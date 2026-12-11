@@ -1,0 +1,69 @@
+:root {
+  /* Superfícies */
+  --color-bg-primary: #faf8f5;
+  --color-bg-secondary: #f2ede4;
+  --color-bg-tertiary: #ebe3d5;
+  --color-surface-card: #ffffff;
+  --color-surface-glass: rgba(250, 248, 245, 0.88);
+
+  /* Identidade da Marca */
+  --color-brand-primary: #2c3a32;
+  --color-brand-primary-light: #3e5146;
+  --color-brand-accent: #c5a065;
+  --color-brand-accent-hover: #b08b50;
+  --color-brand-accent-soft: rgba(197, 160, 101, 0.14);
+
+  /* Textos */
+  --color-text-primary: #1f2622;
+  --color-text-secondary: #56605a;
+  --color-text-muted: #7d8680;
+  --color-text-inverse: #ffffff;
+  --color-text-link: #553501;
+
+  /* Conversão / WhatsApp */
+  --color-whatsapp: #25d366;
+  --color-whatsapp-hover: #1ebe5d;
+
+  /* Bordas e Divisores */
+  --color-border-subtle: rgba(44, 58, 50, 0.1);
+  --color-border-strong: rgba(44, 58, 50, 0.2);
+
+  /* Tipografia */
+  --font-serif: 'Cormorant Garamond', Georgia, serif;
+  --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+
+  /* Escala Tipográfica Fluida */
+  --text-hero: clamp(2.35rem, 4.4vw, 3.75rem);
+  --text-h2: clamp(1.85rem, 3.1vw, 2.75rem);
+  --text-h3: clamp(1.2rem, 1.8vw, 1.45rem);
+  --text-body: clamp(0.95rem, 1.1vw, 1.05rem);
+  --text-sm: 0.875rem;
+  --text-xs: 0.75rem;
+
+  /* Espaçamentos */
+  --space-xs: 0.5rem;
+  --space-sm: 1rem;
+  --space-md: 1.5rem;
+  --space-lg: 2.5rem;
+  --space-xl: 4rem;
+  --space-2xl: 5.5rem;
+
+  /* Container */
+  --container-max: 1180px;
+  --container-pad: clamp(1.25rem, 4vw, 2rem);
+
+  /* Raios */
+  --radius-sm: 8px;
+  --radius-md: 16px;
+  --radius-lg: 24px;
+  --radius-pill: 9999px;
+
+  /* Sombras */
+  --shadow-soft: 0 10px 30px rgba(44, 58, 50, 0.06);
+  --shadow-card: 0 14px 36px rgba(44, 58, 50, 0.08);
+  --shadow-float: 0 12px 28px rgba(37, 211, 102, 0.35);
+
+  /* Transições */
+  --transition-fast: 0.2s ease;
+  --transition-smooth: 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+}

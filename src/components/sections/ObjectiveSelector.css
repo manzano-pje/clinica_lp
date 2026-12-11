@@ -1,0 +1,116 @@
+.objectives {
+  padding-block: var(--space-2xl);
+  background-color: var(--color-bg-primary);
+}
+
+.objectives__tabs {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.65rem;
+  margin-bottom: var(--space-lg);
+}
+
+.objectives__tab {
+  padding: 0.7rem 1.35rem;
+  border-radius: var(--radius-pill);
+  font-size: var(--text-sm);
+  font-weight: 600;
+  color: var(--color-text-secondary);
+  background-color: var(--color-surface-card);
+  border: 1px solid var(--color-border-subtle);
+  transition: all var(--transition-fast);
+}
+
+.objectives__tab:hover {
+  border-color: var(--color-brand-primary);
+  /* color: var(--color-brand-primary); */
+}
+
+.objectives__tab--active {
+  background-color: var(--color-brand-primary);
+  color: var(--color-text-inverse);
+  border-color: var(--color-brand-primary);
+  box-shadow: 0 8px 20px rgba(44, 58, 50, 0.16);
+}
+
+.objectives__panel {
+  background-color: var(--color-surface-card);
+  border: 1px solid var(--color-border-subtle);
+  border-radius: var(--radius-lg);
+  padding: clamp(1.5rem, 3.5vw, 2.75rem);
+  box-shadow: var(--shadow-card);
+  display: grid;
+  grid-template-columns: 1.2fr 0.8fr;
+  gap: var(--space-lg);
+  align-items: center;
+  animation: cardFadeScale 0.35s ease both;
+}
+
+.objectives__panel-title {
+  font-family: var(--font-serif);
+  font-size: clamp(1.55rem, 2.4vw, 2.1rem);
+  font-weight: 600;
+  color: var(--color-brand-primary);
+  margin-bottom: 0.45rem;
+}
+
+.objectives__panel-subtitle {
+  font-size: var(--text-sm);
+  font-weight: 600;
+  color: var(--color-brand-accent);
+  margin-bottom: 1rem;
+}
+
+.objectives__panel-desc {
+  color: var(--color-text-secondary);
+  margin-bottom: 1.35rem;
+}
+
+.objectives__highlights {
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+}
+
+.objectives__highlight-item {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  font-size: var(--text-sm);
+  color: var(--color-text-primary);
+}
+
+.objectives__highlight-icon {
+  color: var(--color-brand-accent);
+  flex-shrink: 0;
+}
+
+.objectives__aside {
+  background-color: var(--color-bg-secondary);
+  border-radius: var(--radius-md);
+  padding: 1.75rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.15rem;
+}
+
+.objectives__meta-row {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  font-size: var(--text-sm);
+  color: var(--color-brand-primary);
+}
+
+.objectives__meta-label {
+  display: block;
+  font-size: var(--text-xs);
+  color: var(--color-text-muted);
+}
+
+@media (max-width: 840px) {
+  .objectives__panel {
+    grid-template-columns: 1fr;
+  }
+}

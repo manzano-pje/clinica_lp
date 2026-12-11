@@ -1,0 +1,44 @@
+.metrics {
+  padding-block: var(--space-lg);
+  border-bottom: 1px solid var(--color-border-subtle);
+  background-color: var(--color-bg-primary);
+}
+
+.metrics__grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5rem;
+  text-align: center;
+}
+
+.metrics__card {
+  padding: 1.25rem;
+}
+
+.metrics__value {
+  font-family: var(--font-serif);
+  font-size: clamp(2rem, 3.2vw, 2.75rem);
+  font-weight: 700;
+  color: var(--color-brand-accent);
+  line-height: 1.1;
+  margin-bottom: 0.35rem;
+}
+
+.metrics__label {
+  font-weight: 700;
+  font-size: var(--text-sm);
+  color: var(--color-brand-primary);
+  margin-bottom: 0.25rem;
+}
+
+.metrics__detail {
+  font-size: var(--text-xs);
+  color: var(--color-text-secondary);
+}
+
+@media (max-width: 760px) {
+  .metrics__grid {
+    grid-template-columns: 1fr;
+    gap: 0.75rem;
+  }
+}
