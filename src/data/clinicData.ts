@@ -170,7 +170,7 @@ export const treatmentsData: TreatmentItem[] = [
     summary:
       'Suaviza linhas da testa, entre as sobrancelhas e pés de galinha mantendo sua expressão leve e natural.',
     imageUrl:
-      '/public/images/tratamento-botox.jpg',
+      '/images/tratamento-botox.jpg',
     whatsappMessage: 'Olá! Gostaria de saber valores e horários para Toxina Botulínica.',
   },
   {
@@ -182,7 +182,7 @@ export const treatmentsData: TreatmentItem[] = [
     summary:
       'Estimula seu próprio organismo a produzir colágeno novo, tratando flacidez com resultado progressivo.',
     imageUrl:
-      '/public/images/tratamento-bioestimulador.jpg',
+      '/images/tratamento-bioestimulador.jpg',
     whatsappMessage: 'Olá! Gostaria de agendar avaliação para Bioestimulador de Colágeno.',
   },
   {
@@ -194,7 +194,7 @@ export const treatmentsData: TreatmentItem[] = [
     summary:
       'Volume equilibrado, contorno elegante e hidratação profunda com ácido hialurônico de alta pureza.',
     imageUrl:
-      '/public/images/tratamento-preenchimento.jpg',
+      '/images/tratamento-preenchimento.jpg',
     whatsappMessage: 'Olá! Gostaria de saber mais sobre Preenchimento Labial e Facial.',
   },
   {
@@ -206,7 +206,7 @@ export const treatmentsData: TreatmentItem[] = [
     summary:
       'Uniformiza o tom da pele, trata manchas e devolve viço intenso sem descamação agressiva.',
     imageUrl:
-      '/public/images/tratamento-lavieen.jpg',
+      '/images/tratamento-lavieen.jpg',
     whatsappMessage: 'Olá! Quero informações sobre o protocolo de Laser Lavieen.',
   },
   {
@@ -218,7 +218,7 @@ export const treatmentsData: TreatmentItem[] = [
     summary:
       'Reposicionamento tecidual imediato aliado ao estímulo intenso de colágeno nas áreas tratadas.',
     imageUrl:
-      '/public/images/tratamento-fios-pdo.jpg',
+      '/images/tratamento-fios-pdo.jpg',
     whatsappMessage: 'Olá! Gostaria de saber mais sobre Fios de Sustentação PDO.',
   },
 ];
@@ -237,7 +237,7 @@ export const specialistData = {
     'Acompanhamento pós-procedimento direto com a equipe clínica',
   ],
   imageUrl:
-    '/public/images/especialista.jpg',
+    '/images/especialista.jpg',
   ctaLabel: 'Agendar Consulta com a Dra. Amanda',
 };
 
