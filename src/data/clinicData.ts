@@ -39,8 +39,8 @@ export interface FaqItem {
 export const clinicConfig = {
   brandName: 'AURA',
   brandSubtitle: 'CLÍNICA DE ESTÉTICA AVANÇADA',
-  logoUrl: '/images/logo.png',
-  logofooterUrl: '/images/logo-negativo.png',
+  logoUrl: '/images/logo.webp',
+  logofooterUrl: '/images/logo-negativo.webp',
   logoAlt: 'Aura Clínica de Estética Avançada',
 
   whatsappNumber: '5511999999999', // Substituir pelo número real do cliente (DDI + DDD + Número)
@@ -59,7 +59,7 @@ export const heroData = {
   primaryCta: 'Agendar Avaliação por WhatsApp',
   secondaryCta: 'Conhecer Tratamentos',
   imageUrl:
-    '/images/hero.jpg',
+    '/images/hero.webp',
   imageAlt: 'Paciente com pele iluminada e aspecto natural na Aura Clínica',
 };
 
@@ -170,7 +170,7 @@ export const treatmentsData: TreatmentItem[] = [
     summary:
       'Suaviza linhas da testa, entre as sobrancelhas e pés de galinha mantendo sua expressão leve e natural.',
     imageUrl:
-      '/images/tratamento-botox.jpg',
+      '/images/tratamento-botox.webp',
     whatsappMessage: 'Olá! Gostaria de saber valores e horários para Toxina Botulínica.',
   },
   {
@@ -182,7 +182,7 @@ export const treatmentsData: TreatmentItem[] = [
     summary:
       'Estimula seu próprio organismo a produzir colágeno novo, tratando flacidez com resultado progressivo.',
     imageUrl:
-      '/images/tratamento-bioestimulador.jpg',
+      '/images/tratamento-bioestimulador.webp',
     whatsappMessage: 'Olá! Gostaria de agendar avaliação para Bioestimulador de Colágeno.',
   },
   {
@@ -194,7 +194,7 @@ export const treatmentsData: TreatmentItem[] = [
     summary:
       'Volume equilibrado, contorno elegante e hidratação profunda com ácido hialurônico de alta pureza.',
     imageUrl:
-      '/images/tratamento-preenchimento.jpg',
+      '/images/tratamento-preenchimento.webp',
     whatsappMessage: 'Olá! Gostaria de saber mais sobre Preenchimento Labial e Facial.',
   },
   {
@@ -206,7 +206,7 @@ export const treatmentsData: TreatmentItem[] = [
     summary:
       'Uniformiza o tom da pele, trata manchas e devolve viço intenso sem descamação agressiva.',
     imageUrl:
-      '/images/tratamento-lavieen.jpg',
+      '/images/tratamento-lavieen.webp',
     whatsappMessage: 'Olá! Quero informações sobre o protocolo de Laser Lavieen.',
   },
   {
@@ -218,7 +218,7 @@ export const treatmentsData: TreatmentItem[] = [
     summary:
       'Reposicionamento tecidual imediato aliado ao estímulo intenso de colágeno nas áreas tratadas.',
     imageUrl:
-      '/images/tratamento-fios-pdo.jpg',
+      '/images/tratamento-fios-pdo.webp',
     whatsappMessage: 'Olá! Gostaria de saber mais sobre Fios de Sustentação PDO.',
   },
 ];
@@ -237,7 +237,7 @@ export const specialistData = {
     'Acompanhamento pós-procedimento direto com a equipe clínica',
   ],
   imageUrl:
-    '/images/especialista.jpg',
+    '/images/especialista.webp',
   ctaLabel: 'Agendar Consulta com a Dra. Amanda',
 };
 

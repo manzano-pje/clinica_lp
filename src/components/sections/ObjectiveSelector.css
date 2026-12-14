@@ -1,6 +1,7 @@
 .objectives {
   padding-block: var(--space-2xl);
   background-color: var(--color-bg-primary);
+  scroll-margin-top: var(--header-height, 26px);
 }
 
 .objectives__tabs {
@@ -110,6 +111,9 @@
 }
 
 @media (max-width: 840px) {
+  .objectives{
+    scroll-margin-top: var(--header-height, 76px);
+  }
   .objectives__panel {
     grid-template-columns: 1fr;
   }

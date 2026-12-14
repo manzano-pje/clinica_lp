@@ -1,6 +1,7 @@
 .testimonials {
   padding-block: var(--space-2xl);
   background-color: var(--color-bg-secondary);
+  scroll-margin-top: var(--header-height, 26px);
 }
 
 .testimonials__top {
@@ -104,12 +105,18 @@
 }
 
 @media (max-width: 960px) {
+  .testemonials{
+      scroll-margin-top: var(--header-height, 76px);
+  }
   .testimonials__track {
     grid-auto-columns: calc(50% - 0.75rem);
   }
 }
 
 @media (max-width: 640px) {
+  .testemonials{
+      scroll-margin-top: var(--header-height, 76px);
+  }
   .testimonials__track {
     grid-auto-columns: 88%;
   }

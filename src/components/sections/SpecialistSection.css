@@ -1,6 +1,7 @@
 .specialist {
   padding-block: var(--space-2xl);
   background-color: var(--color-bg-primary);
+  scroll-margin-top: var(--header-height, 26px);
 }
 
 .specialist__grid {
@@ -83,6 +84,9 @@
 }
 
 @media (max-width: 880px) {
+  .specialist{
+    scroll-margin-top: var(--header-height, 76px);
+  }
   .specialist__grid {
     grid-template-columns: 1fr;
   }

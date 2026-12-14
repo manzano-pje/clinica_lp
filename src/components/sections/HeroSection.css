@@ -1,15 +1,23 @@
 .hero {
   position: relative;
-  padding-block: clamp(2.5rem, 5vw, 4.5rem);
+  padding-block: 0; /* Zera o espaçamento superior/inferior para a foto tocar o topo e o marquee */
   background: linear-gradient(135deg, var(--color-bg-primary) 0%, var(--color-bg-secondary) 100%);
   overflow: hidden;
   z-index: 1;
 }
 
+/* Libera o container da Hero até a borda direita, mantendo o recuo esquerdo alinhado ao site */
+.hero .container {
+  max-width: 100%;
+  padding-right: 0;
+  padding-left: max(1.5rem, calc((100vw - var(--container-max, 1240px)) / 2 + 1.5rem));
+}
+
+
 .hero__grid {
   display: grid;
-  grid-template-columns: 1.15fr 0.85fr; /* Ajuste sutil dando mais espaço ao texto */
-  align-items: center;
+  grid-template-columns: 1fr 1fr; /* Divide exatos 50% / 50% para a foto chegar até o meio da página */
+  align-items: stretch; /* Faz a coluna da imagem acompanhar 100% da altura da seção */
   gap: clamp(2rem, 4vw, 3.5rem);
   position: relative;
 }
@@ -17,25 +25,33 @@
 .hero__content {
   grid-column: 1;
   position: relative;
-  z-index: 10; /* Garante que o texto fique acima de qualquer elemento visual */
-  padding-right: 1.5rem; /* Margem de segurança para evitar que letras encostem no corte */
+  z-index: 10;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  /* O respiro vertical da seção passa para o conteúdo textual */
+  padding-block: clamp(3.5rem, 6vw, 5.5rem);
+  padding-right: 1rem;
 }
 
 .hero__visual {
   grid-column: 2;
   position: relative;
   width: 100%;
-  z-index: 2; /* Menor que o conteúdo, impedindo qualquer corte */
+  display: flex;
+  align-self: stretch;
+  z-index: 2;
 }
 
 .hero__image-frame {
   position: relative;
-  border-radius: var(--radius-lg);
+  width: 100%;
+  height: 100%;
+  min-height: 520px; /* Garante presença editorial mesmo em telas menores */
   overflow: hidden;
-  box-shadow: var(--shadow-card);
-  aspect-ratio: 4 / 4.6;
-  background-color: var(--color-bg-tertiary);
-  isolation: isolate; /* Cria um novo contexto de empilhamento isolado */
+  /* background-color: var(--color-bg-tertiary); */
+  isolation: isolate;
 }
 
 /* Efeito de esmaecimento lateral sutil (fade) */
@@ -45,17 +61,21 @@
   inset: 0;
   background: linear-gradient(
     90deg,
-    rgba(250, 248, 245, 0.45) 0%,
-    rgba(250, 248, 245, 0) 40%
+    var(--color-bg-primary, #faf8f5) 0%,
+    rgba(250, 248, 245, 0.78) 18%,
+    rgba(250, 248, 245, 0) 45%
   );
   pointer-events: none;
-  z-index: 2;
+  z-index: 5;
 }
 
 .hero__image {
+  position:relative;
   width: 100%;
   height: 100%;
+  display: block; /* Remove o espaço fantasma de 4px abaixo de tags <img> inline */
   object-fit: cover;
+  object-position: center top;
   transition: transform 0.7s ease;
   z-index: 1;
 }
@@ -110,8 +130,16 @@
 
 /* RESPONSIVIDADE: Imagem no TOPO no Celular */
 @media (max-width: 860px) {
+
   .hero {
     padding-block: 1.5rem 3rem;
+    scroll-margin-top: var(--header-height, 76px);
+  }
+  .hero .container {
+    width: 100%;
+    max-width: 100%;
+    padding-inline: 0;
+    margin-inline: 0;
   }
 
   .hero__grid {
@@ -129,17 +157,18 @@
     grid-row: 2;
     grid-column: 1;
     padding-right: 0;
+    padding-inline: 1.25rem;
   }
 
-  .hero__image-frame {
-    aspect-ratio: 4 / 3; /* Proporção ideal para mobile */
+   .hero__image-frame {
+    min-height: auto;
   }
 
-  .hero__image-frame::after {
+ .hero__image-frame::after {
     background: linear-gradient(
-      180deg,
-      rgba(250, 248, 245, 0.3) 0%,
-      rgba(250, 248, 245, 0) 40%
+    0deg,
+      rgba(250, 248, 245, 0.35) 0%,
+      rgba(250, 248, 245, 0) 35%
     );
   }
 

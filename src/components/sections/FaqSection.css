@@ -1,6 +1,7 @@
 .faq-section {
   padding-block: var(--space-2xl);
   background-color: var(--color-bg-primary);
+  scroll-margin-top: var(--header-height, 26px);
 }
 
 .faq-list {
@@ -84,4 +85,10 @@
   font-size: var(--text-sm);
   color: var(--color-text-secondary);
   margin-bottom: 1.5rem;
+}
+
+@media (max-width: 860px) {
+  faq-section{
+    scroll-margin-top: var(--header-height, 76px);
+  }
 }
